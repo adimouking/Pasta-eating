@@ -15,9 +15,10 @@ Les ajouts sont stockés uniquement dans le navigateur utilisé, pas partagés e
 
 ## Équipe et liens à compléter
 
-- Membres : Adam ATTIE, Skander HARROUSSI, Mahmud Khan ARAKANI et Alice LE METAYER. Contributions : [À COMPLÉTER]
-- Product Owner : Skander HARROUSSI ; Scrum Master : Adam ATTIE ; développement : Mahmud Khan ARAKANI.
-- Campus EFREI Paris-Villejuif : 30-32 avenue de la République, 94800 Villejuif.
+- Membres : Adam ATTIE, Skander HARROUSSI, Mahmud Khan ARAKANI et Alice LE METAYER.
+- Product Owner : Skander HARROUSSI 
+- Scrum Master : Adam ATTIE  
+- Développeurs: Mahmud Khan ARAKANI, Alice LE METAYER.
 - Jira : https://the-absolute-of-art.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
 - Dépôt GitHub : [LIEN GITHUB À COMPLÉTER]
 - Documentation Confluence : [LIEN CONFLUENCE À COMPLÉTER]
