@@ -15,9 +15,9 @@ Les ajouts sont stockés uniquement dans le navigateur utilisé, pas partagés e
 
 ## Équipe et liens à compléter
 
-- Skander HARROUSSI — Product Owner : définit les besoins, les priorités et les tâches du produit.
-- Adam ATTIE — Scrum Master : facilite l’organisation, clarifie les demandes et aide à lever les obstacles.
-- Mahmud Khan ARAKANI et Alice LE METAYER — développeurs : travaillent sur le site, ses fonctionnalités et leur vérification.
+- Product Owner : Skander HARROUSSI (définit les besoins, les priorités et les tâches du produit)
+- Scrum Master : Adam ATTIE (facilite l’organisation, clarifie les demandes et aide à lever les obstacles) 
+- Développeurs : Mahmud Khan ARAKANI, Alice LE METAYER (travaillent sur le site, ses fonctionnalités et leur vérification) 
 - Campus EFREI Paris-Villejuif : 30-32 avenue de la République, 94800 Villejuif.
 - Jira : https://the-absolute-of-art.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
 - Dépôt GitHub : https://github.com/adimouking/Pasta-eating
