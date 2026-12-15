@@ -42,14 +42,14 @@ Diagramme fonctionnel : visiteur -> catalogue -> fiche -> courriel ; gestionnair
 
 ## PlantUML
 
-**CAS D'UTILISATION :** 
+### CAS D'UTILISATION :  
 <img width="739" height="817" alt="image" src="https://github.com/user-attachments/assets/d5f6bf4d-bf6d-4f28-bccd-11edcd8257b0" />
 
 
-**CLASSES :** 
+### CLASSES : 
 <img width="696" height="820" alt="image" src="https://github.com/user-attachments/assets/3382c11d-2fbe-436a-abcd-11fa71c1d0d6" />
 
 
-**SEQUENCE D'AJOUT :** 
+### SEQUENCE D'AJOUT :
 <img width="1076" height="852" alt="image" src="https://github.com/user-attachments/assets/a116c2fc-f1c0-4772-a071-903ce2ca0cb6" />
 
