@@ -1,4 +1,4 @@
-# I Maestri del Pennello — prototype de galerie
+# I Maestri del Pennello — projet de site de galerie
 
 Prototype de site html simple : catalogue, recherche, description des œuvres, ajout local d'un oeuvre/artiste et possibilité de conctacter le gérant du site. 
 Pour cela : il suffit d'ouvrir "index.html" dans un navigateur (aucune installation nécessaire). 
