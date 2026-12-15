@@ -39,3 +39,9 @@ Les images ajoutées sont limitées à 1 Mo.
 Il n'y a pas de compte ou base de données implémenté. 
 
 Diagramme fonctionnel : visiteur -> catalogue -> fiche -> courriel ; gestionnaire -> formulaire -> stockage local -> catalogue. 
+
+## PlantUML
+
+<img width="739" height="817" alt="image" src="https://github.com/user-attachments/assets/ea704c24-d472-4288-bfdb-c9a05341e650" />
+
+<img width="696" height="820" alt="image" src="https://github.com/user-attachments/assets/0ab04074-a63b-482e-a062-1a08ed6fb89c" />
