@@ -1,32 +1,41 @@
 # I Maestri del Pennello — prototype de galerie
 
-Prototype pédagogique simple : catalogue, recherche, fiche d’œuvre, ajout local et préparation d’un message de contact. Ouvrir `index.html` dans un navigateur moderne ; aucune installation ni connexion serveur n’est nécessaire. Les trois œuvres et noms d’artistes initiaux sont fictifs.
+Prototype de site html simple : catalogue, recherche, description des œuvres, ajout local d'un oeuvre/artiste et possibilité de conctacter le gérant du site. 
+Pour cela : il suffit d'ouvrir "index.html" dans un navigateur (aucune installation nécessaire). 
 
-## Démonstration
+## Organisation 
 
-1. Ouvrir la galerie et rechercher « Camille », puis effacer la recherche.
-2. Ouvrir une fiche œuvre et la fermer.
-3. Ajouter une œuvre avec un titre, un artiste et une description ; elle apparaît dans le catalogue et reste enregistrée après actualisation dans le même navigateur.
-4. Le lien de contact ouvre l’application de messagerie configurée avec l’adresse scolaire `skander.harroussi@efrei.net`. L’utilisateur vérifie et envoie lui-même le message.
+**Objectif produit :** permettre de découvrir une galerie et de consulter ses œuvres. 
+Sprint proposé : rendre démontrable le parcours catalogue -> fiche -> ajout local. 
 
-## Limites
+## Structure
 
-Les ajouts sont stockés uniquement dans le navigateur utilisé, pas partagés entre utilisateurs. Effacer les données du navigateur les supprime. Les images ajoutées sont limitées à 1 Mo et soumises à l’espace disponible. Le contact ne transmet rien automatiquement : il prépare un courriel que l’utilisateur doit envoyer. Aucun compte, paiement, serveur ou base de données n’est implémenté. Les polices distantes sont facultatives ; des polices locales prennent le relais hors ligne.
+"index.html" : contient les sections et formulaires 
+"style.css" : la présentation 
+"app.js" : données et interactions 
 
-## Équipe et liens à compléter
+## Équipe et liens 
 
-- Product Owner : Skander HARROUSSI (définit les besoins, les priorités et les tâches du produit)
-- Scrum Master : Adam ATTIE (facilite l’organisation, clarifie les demandes et aide à lever les obstacles) 
-- Développeurs : Mahmud Khan ARAKANI, Alice LE METAYER (travaillent sur le site, ses fonctionnalités et leur vérification) 
-- Campus EFREI Paris-Villejuif : 30-32 avenue de la République, 94800 Villejuif.
+- Membres : Adam ATTIE, Skander HARROUSSI, Mahmud Khan ARAKANI et Alice LE METAYER.
+- Product Owner : Skander HARROUSSI 
+- Scrum Master : Adam ATTIE  
+- Développeurs: Mahmud Khan ARAKANI, Alice LE METAYER 
+- Campus EFREI Paris-Villejuif : 30-32 avenue de la République, 94800 Villejuif 
 - Jira : https://the-absolute-of-art.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
 - Dépôt GitHub : https://github.com/adimouking/Pasta-eating
 - Documentation Confluence : https://the-absolute-of-art.atlassian.net/wiki/x/AoA4AQ
 
-## Organisation proposée
+## Démonstration
 
-Objectif produit : permettre de découvrir une galerie et de consulter ses œuvres. Sprint proposé : rendre démontrable le parcours catalogue → fiche → ajout local. Une story est terminée lorsque ses critères sont vérifiés, que la navigation fonctionne et que ses limites sont documentées. Les estimations Jira sont des propositions à discuter, non des mesures historiques.
+1. Ouvrir la galerie et rechercher le nom d'un artiste. 
+2. Ouvrir une fiche œuvre et la fermer. 
+3. Ajouter une œuvre avec un titre, un artiste et une description ; elle apparaît dans le catalogue et reste enregistrée après actualisation dans le même navigateur.
+4. Le lien de contact ouvre l’application de messagerie configurée avec l’adresse scolaire "skander.harroussi@efrei.net". L’utilisateur vérifie et envoie lui-même le message.
 
-## Structure
+## Limites
 
-`index.html` contient les sections et formulaires, `style.css` la présentation et `app.js` les données et interactions. Diagramme fonctionnel : visiteur → catalogue → fiche → courriel ; gestionnaire → formulaire → stockage local → catalogue. Aucun historique de sprint, revue, contribution ou test d’équipe n’est présumé : à compléter selon la réalité du projet.
+/!\ Effacer les données du navigateur les supprime. 
+Les images ajoutées sont limitées à 1 Mo.  
+Il n'y a pas de compte ou base de données implémenté. 
+
+Diagramme fonctionnel : visiteur -> catalogue -> fiche -> courriel ; gestionnaire -> formulaire -> stockage local -> catalogue. 
