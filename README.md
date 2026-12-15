@@ -10,9 +10,9 @@ Sprint proposé : rendre démontrable le parcours catalogue -> fiche -> ajout lo
 
 ## Structure
 
-"index.html" : contient les sections et formulaires 
-"style.css" : la présentation 
-"app.js" : données et interactions 
+- "index.html" : contient les sections et formulaires 
+- "style.css" : la présentation 
+- "app.js" : données et interactions 
 
 ## Équipe et liens 
 
