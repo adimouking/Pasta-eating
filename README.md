@@ -30,7 +30,7 @@ Sprint proposé : rendre démontrable le parcours catalogue -> fiche -> ajout lo
 1. Ouvrir la galerie et rechercher le nom d'un artiste. 
 2. Ouvrir une fiche œuvre et la fermer. 
 3. Ajouter une œuvre avec un titre, un artiste et une description ; elle apparaît dans le catalogue et reste enregistrée après actualisation dans le même navigateur.
-4. Le lien de contact ouvre l’application de messagerie configurée avec l’adresse scolaire "skander.harroussi@efrei.net". L’utilisateur vérifie et envoie lui-même le message.
+4. Le lien de contact ouvre l’application de messagerie configurée avec l’adresse scolaire "skander.harroussi@efrei.net". 
 
 ## Limites
 
@@ -42,11 +42,8 @@ Diagramme fonctionnel : visiteur -> catalogue -> fiche -> courriel ; gestionnair
 
 ## PlantUML
 
-**CAS D'UTILISATION :**  
-<img width="739" height="817" alt="image" src="https://github.com/user-attachments/assets/ea704c24-d472-4288-bfdb-c9a05341e650" />
+**CAS D'UTILISATION :** <img width="739" height="817" alt="image" src="https://github.com/user-attachments/assets/ea704c24-d472-4288-bfdb-c9a05341e650" />
 
-**CLASSES :** 
-<img width="696" height="820" alt="image" src="https://github.com/user-attachments/assets/0ab04074-a63b-482e-a062-1a08ed6fb89c" />
+**CLASSES :** <img width="696" height="820" alt="image" src="https://github.com/user-attachments/assets/0ab04074-a63b-482e-a062-1a08ed6fb89c" />
 
-**SEQUENCE D'AJOUT :**  
-<img width="1076" height="852" alt="image" src="https://github.com/user-attachments/assets/56c86890-1ba8-4b16-9b44-adc1213bc03f" />
+**SEQUENCE D'AJOUT :** <img width="1076" height="852" alt="image" src="https://github.com/user-attachments/assets/56c86890-1ba8-4b16-9b44-adc1213bc03f" />
