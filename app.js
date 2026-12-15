@@ -1,10 +1,10 @@
 const CONTACT_EMAIL = 'skander.harroussi@efrei.net';
 const KEY = 'maestri-artworks-v1';
 const defaults = [
-  {id:'demo1',title:'Jardin au matin',artist:'Camille Martin',description:'Une étude imaginaire de lumière et de formes végétales.',color:'#a9bea0'},
-  {id:'demo2',title:'Horizon tranquille',artist:'Alex Moreau',description:'Une composition abstraite inspirée des paysages marins.',color:'#9ab3ad'},
-  {id:'demo3',title:'Terracotta',artist:'Lou Bernard',description:'Une exploration fictive de formes chaudes et de matière.',color:'#c79377'}
-];
+  {id:'demo1',title:'Matin six heures',artist:'Martin Matin',description:'Un portrait représentant avec réalisme les humeurs matinales.',color:'#a9bea0', image : 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwYB815bQrxgj2Q9QMMxa7nvwLjWkYXIsT0lDDCPJYl4OgKGISQB5H970&s=10'},
+  {id:'demo2',title:'The Shrimp',artist:'Skandou Hagrou',description:'Une composition abstraite inspirée des paysages marins.',color:'#9ab3ad', image : 'https://images.joseartgallery.com/185174/conversions/still-life-painting-prawns-painting-seafood-art-thumb900.jpg'},
+  {id:'demo3',title:'Orange',artist:'Lilice Lastar',description:'Un joli paysage aux couleurs chaudes et à la matière bien feuillie.',color:'#c79377', image : 'https://peinture-nature.com/cdn/shop/files/paysagedautomnepeintureacrylique.jpg?v=1724262761&width=1200'}
+]; 
 let artworks;
 try { const stored = JSON.parse(localStorage.getItem(KEY)); artworks = Array.isArray(stored) ? stored : defaults; } catch { artworks = defaults; }
 const gallery = document.querySelector('#gallery'), search = document.querySelector('#search');
